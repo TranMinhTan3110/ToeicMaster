@@ -54,12 +54,13 @@ Hệ thống sử dụng Firebase làm cơ sở dữ liệu chính và xác th�
    cd toeic-backend-api/Src/ToeicBackend.API
    ```
 3. Đảm bảo file `serviceAccountKey.json` đã được đặt đúng thư mục này.
-4. Restore các NuGet package và chạy dự án:
+4. **CẤU HÌNH API KEY AI (QUAN TRỌNG):** Mở file `appsettings.json` tại thư mục này và điền API Key OpenAI và Gemini của Thầy/Cô vào phần `"Gemini": { "ApiKey": "..." }` và `"OpenAi": { "ApiKey": "..." }`. *(Do vấn đề bảo mật tài khoản ngân hàng, nhóm xin phép không đính kèm API Key thật lên Github. Thiếu key này, các tính năng chấm điểm Speaking/Writing AI sẽ không hoạt động).*
+5. Restore các NuGet package và chạy dự án:
    ```bash
    dotnet restore
    dotnet run
    ```
-5. API sẽ khởi chạy tại cổng mặc định. Tài liệu Swagger/Scalar UI có thể được truy cập tại đường dẫn trình duyệt: `http://localhost:5000` (hoặc cổng được cấu hình trên terminal).
+6. API sẽ khởi chạy tại cổng mặc định. Tài liệu Swagger/Scalar UI có thể được truy cập tại đường dẫn trình duyệt: `http://localhost:5000` (hoặc cổng được cấu hình trên terminal).
 
 ---
 
@@ -104,11 +105,9 @@ Hệ thống sử dụng Firebase làm cơ sở dữ liệu chính và xác th�
 Để thuận tiện cho việc đánh giá và chấm điểm đồ án, Thầy/Cô có thể sử dụng các tài khoản test mặc định sau đây:
 
 - **Tài khoản Admin (Đăng nhập trên Web):**
-  - Email: `admin@toeicmaster.com` (hoặc email đã đăng ký có role `admin`)
-  - Mật khẩu mẫu: `Admin@123`
+  - Email: `nguyengamo@gmail.com` (hoặc email đã đăng ký có role `admin`)
+  - Mật khẩu mẫu: `nguyenbong123`
 - **Tài khoản Học viên (Đăng nhập trên Mobile):**
-  - Email: `student@toeicmaster.com`
-  - Mật khẩu mẫu: `Student@123`
-- **Tài khoản Học viên Test 2:**
-  - Email: `testuser@gmail.com`
-  - Mật khẩu: `123456`
+  - Email: `abc4@gmail.com`
+  - Mật khẩu mẫu: `@Tan1234`
+
